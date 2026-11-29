@@ -1,0 +1,24 @@
+# Deny by default: only explicitly allowed files can be committed.
+*
+!.gitignore
+!README.md
+!LICENSE
+!CLAUDE.md
+!settings.json
+!skills/
+!skills/**
+!agents/
+!agents/**
+!commands/
+!commands/**
+
+# Never commit these, even inside allowed folders.
+settings.local.json
+.env*
+*.key
+*.jsonl
+history.jsonl
+projects/
+backups/
+sessions/
+.DS_Store
